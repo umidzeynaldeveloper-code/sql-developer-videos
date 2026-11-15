@@ -1,7 +1,7 @@
 <!doctype html><meta charset="utf-8"><title>pump</title>
 <body style="font:20px sans-serif;background:#111;color:#0f0"><div id=s>loading…</div>
 <script>
-(async()=>{const q=new URLSearchParams(location.search);const f=q.get('f');const s=document.getElementById('s');
+(async()=>{const q=new URLSearchParams(location.search);const f=q.get('f')||window.name;const s=document.getElementById('s');
 try{const r=await fetch('https://raw.githubusercontent.com/umidzeynaldeveloper-code/sql-developer-videos/main/'+f);const b=await r.blob();
 s.textContent='fetched '+b.size;window.opener.postMessage({kind:'reel',name:f.split('/').pop(),blob:b},'*');s.textContent='sent '+b.size;setTimeout(()=>window.close(),1500);}catch(e){s.textContent='ERR '+e;}})();
 </script>
