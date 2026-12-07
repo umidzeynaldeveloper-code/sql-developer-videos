@@ -1,0 +1,14 @@
+{
+ "L4": {
+  "yt_url": "https://youtu.be/Cvnrs0rWjt0",
+  "ig": "Your query should return 3 people. Oracle returns 1. No error 😱\nWhere did Sara and Leyla go?\n\n📦 NULL = a closed box: nobody knows what's inside\n❓ NULL = 200? → UNKNOWN (not TRUE, not FALSE)\n🚪 WHERE keeps only TRUE rows → UNKNOWN is thrown away\n🚫 WHERE bonus = NULL → no rows (NULL = NULL is UNKNOWN too)\n✅ WHERE bonus IS NULL → the right test\n\nNULL is not zero. It's \"I don't know\" 💡\n\nThe full 6-minute video covers the NOT IN trap, NVL / COALESCE, '' = NULL in Oracle and more 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#sql #oracle #database #learnsql #plsql"
+ },
+ "L5": {
+  "yt_url": "https://youtu.be/0vHOnhGBwmA",
+  "ig": "Your report shows N, S, D, C… nobody knows what they mean 🤔\nYou need an if / else inside SQL: CASE\n\n1️⃣ CASE status WHEN 'N' THEN 'New' … ELSE … END\n   → a brand-new column with real words\n⚠️ The FIRST true WHEN wins\n   → check ≥ 100 before ≥ 1000 and 1200 becomes 'medium' ✗\n✅ Most specific rule first: big → medium → small\n\nCASE = if / else, row by row 💡\n\nThe full 5-minute video covers missing ELSE, CASE + NULL, DECODE, ORA-00932 and ORA-06592 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#sql #oracle #database #learnsql #plsql"
+ },
+ "L6": {
+  "yt_url": "https://youtu.be/EuPHhM4cJUg",
+  "ig": "Who is the best seller in each region? GROUP BY gives the number… but the names are gone 🤔\nWindow functions keep every row AND rank it\n\n🔢 ROW_NUMBER: 1, 2, 3 … always unique\n🥇 RANK: ties share 1st, then a gap (1, 1, 3)\n🥈 DENSE_RANK: ties share, no gap (1, 1, 2)\n🏆 RANK in WHERE → ORA-30483: window functions are not allowed here\n   → compute in a subquery, filter outside\n\nRows stay, a ranking is added 💡\n\nThe full 6-minute video covers PARTITION BY, running totals, the hidden ROWS trap and LAG / LEAD 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#sql #oracle #database #learnsql #plsql"
+ }
+}
