@@ -10,5 +10,9 @@
  "L6": {
   "yt_url": "https://youtu.be/7NJNT5YBSgs",
   "ig": "Who is the best seller in each region? GROUP BY gives the number… but the names are gone 🤔\nWindow functions keep every row AND rank it\n\n🔢 ROW_NUMBER: 1, 2, 3 … always unique\n🥇 RANK: ties share 1st, then a gap (1, 1, 3)\n🥈 DENSE_RANK: ties share, no gap (1, 1, 2)\n🏆 RANK in WHERE → ORA-30483: window functions are not allowed here\n   → compute in a subquery, filter outside\n\nRows stay, a ranking is added 💡\n\nThe full 6-minute video covers PARTITION BY, running totals, the hidden ROWS trap and LAG / LEAD 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#sql #oracle #database #learnsql #plsql"
+ },
+ "L7": {
+  "yt_url": "https://youtu.be/QDhspOzewZ8",
+  "ig": "\"Starts with Ali\" takes 0.01 s. \"Contains ali\" takes 9 s 🤔\nThe only difference: one % sign at the front\n\n📖 An index is a sorted phone book\n⚡ LIKE 'Ali%' → jump to Ali → INDEX RANGE SCAN\n🐢 LIKE '%li' → first letter unknown → TABLE ACCESS FULL\n🔠 LIKE is case-sensitive → UPPER(name) + a function-based index\n🔍 _ is a wildcard → LIKE 'A\\_1' ESCAPE '\\' for a real underscore\n\nPrefix search = fast · leading % = full scan 💡\n\nThe full 5-minute video covers the ORA-01424 escape trap, NULL and LIKE, and Oracle Text 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#sql #oracle #database #learnsql #plsql"
  }
 }
