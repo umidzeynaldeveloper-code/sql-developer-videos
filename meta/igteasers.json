@@ -18,5 +18,17 @@
  "L8": {
   "yt_url": "https://youtu.be/jkCrMI9_Qe0",
   "ig": "You wanted to move ONE customer. \"3 rows updated.\" Everyone moved 😱\nYou forgot the WHERE.\n\n↩️ Nothing is final until COMMIT → ROLLBACK brings it all back\n✅ Habit: SELECT COUNT(*) with the same WHERE first, then compare the counts\n👀 Before COMMIT, other sessions can't see your change\n🗑️ DELETE can be rolled back · TRUNCATE commits, no way back\n\nTest the WHERE · check the count · then COMMIT 💡\n\nThe full 5-minute video covers INSERT errors (ORA-00001, ORA-01400), row locks and the = NULL trap 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#sql #oracle #database #learnsql #plsql"
+ },
+ "L1": {
+  "yt_url": "https://youtu.be/4wCKJUGmJkI",
+  "ig": "A monthly report: 2 seconds on Friday, 40 minutes on Monday. Nobody changed the code 😱\n\n🔍 Get the REAL plan: GATHER_PLAN_STATISTICS + DISPLAY_CURSOR 'ALLSTATS LAST'\n🎯 Find the biggest gap between E-Rows and A-Rows\n📊 Old statistics after a big load → gather fresh ones\n🛠️ Fix in order: SQL → statistics → index → baseline → hint last\n\nResult: 40 min → 2.1 s 💡\n\nThe full 6-minute video walks through all 8 steps 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#oracle #sql #sqltuning #performance #database"
+ },
+ "L2": {
+  "yt_url": "https://youtu.be/PsdrJkilqTY",
+  "ig": "A nightly PL/SQL batch: 2,000,000 payments, 3 h 10 min. The window: 1 hour 😱\n\n⏳ COMMIT after every row = 52 minutes of log file sync\n🔁 BULK COLLECT … LIMIT + FORALL: 2,000 context switches instead of 2,000,000\n🔗 JOIN instead of per-row lookups: rates read once\n✅ Verify: same counts, same totals\n\n3h 10m → 2h 18m → 38m → 14m → 6m → 3m 40s 💡\n\nThe full 5-minute video shows all 6 steps with the code 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#oracle #plsql #sql #performance #database"
+ },
+ "L3": {
+  "yt_url": "https://youtu.be/y4A-vURIPH4",
+  "ig": "You press Enter. 0.01 s later the answer is there. What happened in between? 🤔\n\n🍽️ Think of a restaurant:\n1️⃣ PARSE — the waiter checks your order\n2️⃣ OPTIMIZE — the head chef picks the best way to cook it\n3️⃣ EXECUTE — the cooks do the work\n4️⃣ FETCH — the plates come to your table\n\n📚 Seen it before → soft parse (fast) · new text → hard parse (slow)\n💾 First read from disk, next time from the buffer cache\n\nThe full 6-minute video explains every stage with pictures 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#oracle #sql #database #learnsql #plsql"
  }
 }
