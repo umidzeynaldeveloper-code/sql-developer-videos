@@ -14,5 +14,9 @@
  "L7": {
   "yt_url": "https://youtu.be/QDhspOzewZ8",
   "ig": "\"Starts with Ali\" takes 0.01 s. \"Contains ali\" takes 9 s 🤔\nThe only difference: one % sign at the front\n\n📖 An index is a sorted phone book\n⚡ LIKE 'Ali%' → jump to Ali → INDEX RANGE SCAN\n🐢 LIKE '%li' → first letter unknown → TABLE ACCESS FULL\n🔠 LIKE is case-sensitive → UPPER(name) + a function-based index\n🔍 _ is a wildcard → LIKE 'A\\_1' ESCAPE '\\' for a real underscore\n\nPrefix search = fast · leading % = full scan 💡\n\nThe full 5-minute video covers the ORA-01424 escape trap, NULL and LIKE, and Oracle Text 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#sql #oracle #database #learnsql #plsql"
+ },
+ "L8": {
+  "yt_url": "TBD",
+  "ig": "You wanted to move ONE customer. \"3 rows updated.\" Everyone moved 😱\nYou forgot the WHERE.\n\n↩️ Nothing is final until COMMIT → ROLLBACK brings it all back\n✅ Habit: SELECT COUNT(*) with the same WHERE first, then compare the counts\n👀 Before COMMIT, other sessions can't see your change\n🗑️ DELETE can be rolled back · TRUNCATE commits, no way back\n\nTest the WHERE · check the count · then COMMIT 💡\n\nThe full 5-minute video covers INSERT errors (ORA-00001, ORA-01400), row locks and the = NULL trap 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#sql #oracle #database #learnsql #plsql"
  }
 }
