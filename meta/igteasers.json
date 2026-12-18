@@ -30,5 +30,9 @@
  "L3": {
   "yt_url": "https://youtu.be/y4A-vURIPH4",
   "ig": "You press Enter. 0.01 s later the answer is there. What happened in between? 🤔\n\n🍽️ Think of a restaurant:\n1️⃣ PARSE — the waiter checks your order\n2️⃣ OPTIMIZE — the head chef picks the best way to cook it\n3️⃣ EXECUTE — the cooks do the work\n4️⃣ FETCH — the plates come to your table\n\n📚 Seen it before → soft parse (fast) · new text → hard parse (slow)\n💾 First read from disk, next time from the buffer cache\n\nThe full 6-minute video explains every stage with pictures 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#oracle #sql #database #learnsql #plsql"
+ },
+ "L9": {
+  "yt_url": "TBD",
+  "ig": "The same query, copied into 12 reports. The rule changes — 12 places to edit 😩\nWrite it once, give it a name: a VIEW.\n\n🪟 A view stores 0 rows — only the saved SELECT\n🚧 Update a row out of the view and it disappears → WITH CHECK OPTION stops it (ORA-01402)\n⭐ SELECT * in a view is expanded at creation — a new column won't show until CREATE OR REPLACE VIEW\n\nThe full 5-minute video also covers security with views, updating through a view, READ ONLY views and whether a view is faster 👇\n\n▶ Full video (with chapters) on YouTube: @UmidZeynalDeveloper\nFollow @sql_developer_no1 for more Oracle explained visually 🚀\n\n#oracle #sql #database #learnsql #plsql"
  }
 }
