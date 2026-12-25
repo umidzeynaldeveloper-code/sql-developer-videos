@@ -26,5 +26,33 @@
  "AZ7": {
   "title": "Müsahibə sualı: ROWNUM",
   "ig": "🎤 Müsahibə sualı: WHERE ROWNUM 3-ə qədər, sonra ORDER BY price DESC. Ən bahalı üç məhsul çıxır?\n\n1️⃣ Oracle əvvəl ilk üç sətri götürür\n2️⃣ Sonra yalnız həmin üçünü sıralayır\n❌ Ən bahalı məhsul siyahıya düşməyə bilər\n\n✅ 12c və sonrası: ORDER BY, sonra FETCH FIRST 3 ROWS ONLY\n🕰️ Köhnə versiya: ORDER BY alt sorğuda, ROWNUM çöldə\n\n👇 A) Bəli, yoxsa B) Xeyr? Düzünü yaz.\n📤 Müsahibəyə gedən dostuna göndər.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ8": {
+  "title": "COUNT(*) və NULL",
+  "ig": "🎤 Müsahibə sualı: cədvəldə 5 müştəri var. COUNT(*) və COUNT(telefon) nə qaytarır?\n\n🔢 COUNT(*) bütün sətirləri sayır: 5\n📞 COUNT(telefon) yalnız dəyəri olanları: 3\n🕳️ NULL sayılmır\n\n💡 İki hesabatda say tutmursa, əvvəl NULL-lara bax.\n\n👇 A) 5 və 5, yoxsa B) 5 və 3? Baxmadan cavab verdin?\n📤 Müsahibəyə hazırlaşan dostuna göndər.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ9": {
+  "title": "Boş mətn = NULL",
+  "ig": "🤔 Ata adı boş olanları axtarırsan: WHERE ata_adi = ''. Nəticə: 0 sətir.\n\n🔎 Oracle-da boş mətn ayrıca dəyər deyil, NULL sayılır\n❓ NULL ilə bərabərlik heç vaxt doğru olmur\n\n✅ Həll: WHERE ata_adi IS NULL\n\n💡 Başqa bazalardan gələnlər bu fərqə çox düşür.\n\n👇 Səndə belə olub? Şərhdə yaz.\n🔖 Yadda saxla.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ10": {
+  "title": "Sıfıra bölmə",
+  "ig": "💥 Qiymət hesabatı çökdü: ORA-01476 divisor is equal to zero.\n\n🧮 amount / qty yazmısan\n0️⃣ Bir məhsulun satış sayı sıfırdır, sıfıra bölmək olmaz\n\n✅ Həll: amount / NULLIF(qty, 0)\n➡️ qty 0-dırsa NULL olur, nəticə xəta yox, boş olur\n\n💡 Hər bölmədə soruş: məxrəc sıfır ola bilərmi?\n\n👇 Bu xəta səndə neçə dəfə çıxıb?\n🔖 Yadda saxla.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ11": {
+  "title": "Mətn sıralaması",
+  "ig": "🔍 Xətanı tap: kodları sıraladın, nəticə 1, 10, 11, 2, 3, 9. Niyə 10 ikidən əvvəldir?\n\n🔤 code sütunu mətndir (VARCHAR2), rəqəm deyil\n➡️ Mətn hərf-hərf müqayisə olunur: '1' həmişə '2'-dən əvvəldir\n\n✅ Həll: ORDER BY TO_NUMBER(code)\n🏆 Ən yaxşısı: rəqəmi əvvəldən NUMBER sütununda saxla\n\n👇 Cavabı videodan əvvəl tapdın? Şərhdə yaz.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ12": {
+  "title": "UNION və UNION ALL",
+  "ig": "💸 Noyabr və dekabr satışlarını birləşdirdin. Cəm 320 olmalıdır, hesabat 220 göstərir.\n\n🧹 UNION eyni sətirləri bir dəfə saxlayır\n💯 İki dənə 100 var idi, biri silindi\n\n✅ Həll: UNION ALL — heç nə silmir\n⚡ Təkrarları axtarmadığı üçün həm də daha sürətlidir\n\n💡 Təkrarı silmək lazım deyilsə, UNION ALL yaz.\n\n👇 Sən adətən hansını yazırsan?\n📤 Komandandakı dostuna göndər.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ13": {
+  "title": "Gizli tip çevrilməsi",
+  "ig": "🐌 account_no sütununda indeks var, sorğu yenə bütün cədvəli oxuyur.\n\n🔤 Sütun mətndir, sən isə rəqəm yazmısan: account_no = 100200300\n🔄 Oracle hər sətirdə sütunu rəqəmə çevirir: TO_NUMBER(account_no)\n🚫 Sütunda funksiya olanda adi indeks işləmir\n⚠️ Hərfli kod varsa, ORA-01722 də çıxa bilər\n\n✅ Həll: account_no = '100200300'\n\n💡 Mətni mətnlə, rəqəmi rəqəmlə müqayisə et.\n\n👇 Bu dırnağı unudan olub?\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ14": {
+  "title": "ORA-01427",
+  "ig": "❗ ORA-01427: single-row subquery returns more than one row. Tanış gəlir?\n\n🧩 SELECT-in içindəki alt sorğu bir dəyər gözləyir\n📦 Amma bir müştərinin iki sifarişi var, iki sətir qayıdır\n\n✅ Həll: alt sorğunu bir dəyərə yığ — SUM, MAX və ya COUNT\n\n💡 SELECT-in içində alt sorğu həmişə tək dəyər qaytarmalıdır.\n\n👇 Bu xəta sənə nə vaxt çıxıb?\n🔖 Yadda saxla.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
  }
 }
