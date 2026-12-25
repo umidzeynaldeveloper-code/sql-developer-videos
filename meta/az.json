@@ -54,5 +54,33 @@
  "AZ14": {
   "title": "ORA-01427",
   "ig": "❗ ORA-01427: single-row subquery returns more than one row. Tanış gəlir?\n\n🧩 SELECT-in içindəki alt sorğu bir dəyər gözləyir\n📦 Amma bir müştərinin iki sifarişi var, iki sətir qayıdır\n\n✅ Həll: alt sorğunu bir dəyərə yığ — SUM, MAX və ya COUNT\n\n💡 SELECT-in içində alt sorğu həmişə tək dəyər qaytarmalıdır.\n\n👇 Bu xəta sənə nə vaxt çıxıb?\n🔖 Yadda saxla.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ15": {
+  "title": "GROUP BY xətası",
+  "ig": "❗ ORA-00979: not a GROUP BY expression. Hər şöbənin maaş cəmini çıxarırsan, Oracle isə xəta verir.\n\n👥 IT şöbəsində iki nəfər var, nəticədə isə IT bir sətirdir\n🤷 Bir sətirdə hansı adı göstərsin? Oracle seçə bilmir\n\n✅ Həll: name sütununu SELECT-dən çıxart\n📏 Qayda: SELECT-dəki hər sütun ya GROUP BY-da olmalıdır, ya da SUM, COUNT kimi funksiyanın içində\n\n👇 Bu xəta sənə ilk dəfə nə vaxt çıxıb?\n🔖 Yadda saxla.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ16": {
+  "title": "AVG və NULL",
+  "ig": "🎤 Müsahibə sualı: üç işçinin bonusu 100, NULL və 200. AVG(bonus) nə qaytarır?\n\n🅰️ 100, yoxsa 🅱️ 150?\n\n✅ Cavab: 150\n🕳️ AVG NULL dəyərləri atır: (100 + 200) / 2\n👤 Murad heç sayılmadı\n\n💡 Hamını saymaq lazımdırsa: AVG(NVL(bonus, 0)) = 100\n📊 Hansı düzdür? Bunu biznes sualı həll edir\n\n👇 Baxmadan düz cavab verdin?\n📤 Müsahibəyə hazırlaşan dostuna göndər.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ17": {
+  "title": "TRUNCATE və ROLLBACK",
+  "ig": "😱 Səhv cədvələ TRUNCATE yazdın. ROLLBACK edirsən... heç nə geri gəlmir.\n\n🧱 TRUNCATE adi DELETE deyil, DDL əmridir\n✔️ Özü avtomatik COMMIT edir\n↩️ ROLLBACK-un qaytaracağı heç nə qalmır\n\n✅ Geri qaytarmaq ehtimalı varsa: DELETE, yoxla, sonra COMMIT\n👀 TRUNCATE-dən əvvəl cədvəlin adını iki dəfə oxu\n\n👇 Səndə belə olub? Düzünü yaz 🙂\n🔖 Yadda saxla.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ18": {
+  "title": "WHERE və HAVING",
+  "ig": "🔍 Xətanı tap: cəmi 500-dən çox olan müştəriləri axtarırsan, şərti WHERE SUM(amount) kimi yazmısan.\n\n❗ Oracle: ORA-00934 group function is not allowed here\n⏱️ WHERE sətirləri qruplamadan ƏVVƏL süzür, o anda SUM hələ yoxdur\n\n✅ Həll: şərti HAVING SUM(amount) hissəsinə köçür\n📏 WHERE sətirləri, HAVING qrupları süzür\n\n👇 5 saniyədə tapdın? Şərhdə yaz.\n🔖 Yadda saxla.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ19": {
+  "title": "Sequence boşluqları",
+  "ig": "🤔 Faktura nömrələri: 4, 5, 7, 8. Nömrə 6 hara getdi? Heç kim silməyib.\n\n🔢 Bir əməliyyat sequence-dən 6 götürdü, sonra ROLLBACK oldu\n↩️ Sequence nömrəni geri almır\n🔌 Server yenidən başlayanda yaddaşdakı (cache) nömrələr də itə bilər\n\n✅ Boşluqlar normaldır: sequence unikal nömrə verir, boşluqsuz ardıcıllıq yox\n⚠️ Boşluqsuz nömrə şərtdirsə, sequence bunun üçün deyil\n\n👇 Səndən də soruşublar: nömrə niyə atlayıb?\n📤 Komandana göndər.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ20": {
+  "title": "DESC və NULLS LAST",
+  "ig": "📉 Top 3 maaşı çıxardın, ilk iki yerdə boş maaşlar çıxdı.\n\n🔝 Oracle sıralamada NULL-u ən böyük dəyər sayır\n⬆️ Artan sırada (ASC) NULL axırdadır\n⬇️ Azalan sırada (DESC) isə ən başda\n\n✅ Həll: ORDER BY salary DESC NULLS LAST\n💡 Azalan sıralamada həmişə NULL-ları yoxla\n\n👇 Bu sənin hesabatında da ola bilər? Yoxla.\n🔖 Yadda saxla.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ21": {
+  "title": "NULL ilə hesab",
+  "ig": "🎤 Müsahibə sualı: Nigarın maaşı 1000, bonusu NULL. salary + bonus nə qaytarır?\n\n🅰️ 1000, yoxsa 🅱️ NULL?\n\n✅ Cavab: NULL\n🕳️ NULL ilə hər hesab NULL olur: 1000 + NULL = NULL\n📊 Hesabatda Nigarın cəmi boş görünəcək\n\n✅ Həll: salary + NVL(bonus, 0)\n⚠️ Toplama, çıxma, vurma, bölmə — hamısında eyni qayda\n\n👇 Düz tapdın? Şərhdə yaz.\n📤 Dostuna göndər.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
  }
 }
