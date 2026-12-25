@@ -1,0 +1,30 @@
+{
+ "AZ1": {
+  "title": "Bu SQL sorğusu niyə yavaşdır?",
+  "ig": "🐌 İndeks var, sorğu yenə yavaşdır. Tanış gəlir?\n\n🔎 Səbəb çox vaxt bir sözdür: TRUNC(created_at)\n📚 İndeks created_at dəyərlərini sıra ilə saxlayır, TRUNC(created_at) dəyərlərini yox\n🐢 Ona görə Oracle adətən bütün cədvəli oxuyur\n\n✅ Həll: funksiyanı sil, tarix aralığı yaz\n➡️ günün əvvəlindən növbəti günün əvvəlinə qədər\n\n💡 Qayda: WHERE-də indeksli sütunu təmiz saxla.\n\n👇 Səndə belə sorğu olub? Şərhdə yaz.\n🔖 Yadda saxla, SQL yazan dostuna göndər.\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ2": {
+  "title": "Xətanı tap: JOIN və SUM",
+  "ig": "🔍 Sifarişlər 100 və 50 manatdır. Cəm 150 olmalıdır, sorğu 250 göstərir. Niyə?\n\n🧩 Bir sifarişdə iki məhsul var\n🔗 JOIN həmin sifarişi iki sətir edir\n➕ SUM da məbləği iki dəfə toplayır\n\n✅ Məhsulu olan sifarişlər lazımdırsa, EXISTS yaz. O, sətirləri çoxaltmır.\n\n💡 Cəm şübhəlidirsə, əvvəl JOIN-dən sonrakı sətir sayına bax.\n\n👇 Cavabı baxmadan tapdın? Şərhdə düzünü yaz.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ3": {
+  "title": "NOT IN və NULL",
+  "ig": "😶 0 sətir. Xəta da yoxdur. Ən pis səhv budur.\n\n📋 NOT IN siyahısında bir dənə NULL var\n❓ NULL ilə müqayisə nə doğrudur, nə yanlış: naməlumdur\n🚫 WHERE yalnız doğru olanı buraxır, ona görə heç kim keçmir\n\n✅ Həll: NOT EXISTS\n\n💡 Alt sorğudakı sütun NULL ola bilərsə, NOT IN yazma.\n\n👇 Bu səhvə düşmüsən? Şərhdə yaz.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ4": {
+  "title": "WHERE yazmağı unutdum",
+  "ig": "😱 DELETE yazdın, WHERE-i unutdun, üstəlik COMMIT etdin.\n\n🕰️ Oracle köhnə məlumatı bir müddət UNDO-da saxlayır\n↩️ AS OF TIMESTAMP ilə cədvəlin 10 dəqiqə əvvəlki halını oxuyub geri yaza bilərsən\n⏳ Tez ol: UNDO-nun yeri bitəndə köhnə məlumat itir\n🚧 TRUNCATE-dən sonra bu üsul işləmir\n\n⚠️ Videodakı sorğu cədvəl tam boşalanda uyğundur. Bir hissəsi silinibsə, yalnız itən sətirləri geri yaz.\n\n💡 Vərdiş: əvvəl eyni WHERE ilə SELECT, sonra DELETE.\n\n👇 Səndə belə gün olub?\n🔖 Yadda saxla, bir gün lazım olacaq.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ5": {
+  "title": "Ayın son günü hara itdi?",
+  "ig": "📅 Noyabr hesabatı düz görünür, amma 30 noyabr demək olar ki, yoxdur.\n\n🕛 Saatı yazmayanda Oracle tarixi 00:00:00 kimi götürür\n🚪 BETWEEN 30 noyabrın yalnız ilk anını tutur, gün ərzindəki ödənişlər kənarda qalır\n\n✅ Həll: başlanğıc ayın 1-i daxil olmaqla, son növbəti ayın 1-dən kiçik\n\n💡 Belə yazanda ayın neçə gün olması fərq etmir.\n\n👇 Hesabatlarında BETWEEN var? Bir də yoxla.\n🔖 Yadda saxla.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ6": {
+  "title": "LEFT JOIN niyə işləmədi?",
+  "ig": "🤔 LEFT JOIN yazmısan, amma INNER JOIN kimi işləyir?\n\n👥 LEFT JOIN bütün müştəriləri saxlayır\n🧹 Sonra WHERE sağ cədvələ şərt qoyur və boş qalanları silir\n\n✅ Həll: şərti WHERE-dən ON-a keçir\n\n💡 Sağ cədvəlin şərti ON-da qalsın.\n\n👇 Sən şərti adətən harada yazırsan: ON, yoxsa WHERE?\n📤 Komandandakı dostuna göndər.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ },
+ "AZ7": {
+  "title": "Müsahibə sualı: ROWNUM",
+  "ig": "🎤 Müsahibə sualı: WHERE ROWNUM 3-ə qədər, sonra ORDER BY price DESC. Ən bahalı üç məhsul çıxır?\n\n1️⃣ Oracle əvvəl ilk üç sətri götürür\n2️⃣ Sonra yalnız həmin üçünü sıralayır\n❌ Ən bahalı məhsul siyahıya düşməyə bilər\n\n✅ 12c və sonrası: ORDER BY, sonra FETCH FIRST 3 ROWS ONLY\n🕰️ Köhnə versiya: ORDER BY alt sorğuda, ROWNUM çöldə\n\n👇 A) Bəli, yoxsa B) Xeyr? Düzünü yaz.\n📤 Müsahibəyə gedən dostuna göndər.\n\n➕ Azərbaycanca SQL üçün izlə: @sql_developer_no1\n\n#sql #oracle #azerbaycan #proqramlasdirma #database"
+ }
+}
